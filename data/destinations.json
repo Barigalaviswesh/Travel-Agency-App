@@ -1,0 +1,167 @@
+[
+{
+        "id": "1",
+        "name": "Tropical Paradise Resort",
+        "image": "https://images.unsplash.com/photo-1730944524570-44f1c584fd54?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0",
+        "description": "Pure paradise on a Maldives beach: soft white sand, turquoise waters, and swaying palm trees -- WorldWanderer",
+        "rating": 4.8,
+        "price": "150",
+        "duration": "3",
+        "location": "Pacific Ocean",
+        "category": "Beachs"
+    },
+    {
+        "id": "2",
+        "name": "Alpine Chalet Retreat",
+        "image": "https://images.unsplash.com/photo-1743794260086-74cf1d82c324?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0",
+        "description": "Rooms Hotel Kazbegi is a bespoke mountain lodge nestled in the heart of the Georgian Caucasus Mountains...",
+        "rating": 4.5,
+        "price": "120",
+        "duration": "4",
+        "location": "Switzerland",
+        "category": "Mountains"
+    },
+    {
+        "id": "3",
+        "name": "Urban Explorer's Dream",
+        "image": "https://plus.unsplash.com/premium_photo-1682320427239-9bcaeaea81e7?q=80&w=1172&auto=format&fit=crop&ixlib=rb-4.1.0",
+        "description": "A breathtaking aerial view of a winding road cutting through a dense, vibrant forest...",
+        "rating": 4.7,
+        "price": "250",
+        "duration": "2",
+        "location": "USA",
+        "category": "cities"
+    },
+    {
+        "id": "4",
+        "name": "Enchanted Forest Retreat",
+        "image": "https://plus.unsplash.com/premium_photo-1686090450488-48ce19426bbe?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8RW5jaGFudGVkJTIwRm9yZXN0JTIwUmV0cmVhdHxlbnwwfHwwfHx8MA%3D%3D",
+        "description": "A small, cozy wooden cabin stands nestled in the heart of a dense green forest...",
+        "rating": 4.6,
+        "price": "250",
+        "duration": "3",
+        "location": "Pacific Ocean",
+        "category": "Forests"
+    },
+    {
+        "id": "5",
+        "name": "Tranquil Lakeside Haven",
+        "image": "https://images.unsplash.com/photo-1636099939809-2e0a72d93f0b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fFRyYW5xdWlsJTIwTGFrZXNpZGUlMjBIYXZlbnxlbnwwfHwwfHx8MA%3D%3D",
+        "description": "A serene wooden boat floats gently on the still surface of a crystal-clear lake...",
+        "rating": 4.7,
+        "price": "250",
+        "duration": "3",
+        "location": "England",
+        "category": "Lakes"
+    },
+    {
+        "id": "6",
+        "name": "Sandy Shores Beach Resort",
+        "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=60",
+        "description": "A narrow footpath made of wooden planks leads toward a small jetty...",
+        "rating": 4.9,
+        "price": "350",
+        "duration": "3",
+        "location": "Pacific Ocean",
+        "category": "Mountains"
+    },
+    {
+        "id": "10",
+        "name": "Desert Mirage Camp",
+        "image": "https://images.unsplash.com/photo-1610441783225-fc6b5d83b57b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8RGVzZXJ0JTIwTWlyYWdlJTIwQ2FtcHxlbnwwfHwwfHx8MA%3D%3D",
+        "description": "Golden dunes stretch as far as the eye can see...",
+        "rating": 4.6,
+        "price": "220",
+        "duration": "2",
+        "location": "Sahara Desert, Morocco",
+        "category": "Deserts"
+    },
+    {
+        "id": "11",
+        "name": "Icelandic Ice Caves Adventure",
+        "image": "https://plus.unsplash.com/premium_photo-1673491311222-0b65ed5cf0ae?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "description": "Crystal blue ice caves carved beneath Iceland’s glaciers create a surreal world of frozen beauty...",
+        "rating": 4.9,
+        "price": "400",
+        "duration": "1",
+        "location": "Vatnajökull, Iceland",
+        "category": "Mountains"
+    },
+    {
+        "id": "12",
+        "name": "Historic Venice Canals",
+        "image": "https://media.istockphoto.com/id/1388018793/photo/grand-canal-in-venice.webp?a=1&b=1&s=612x612&w=0&k=20&c=y_VSK0TN3ilU1buAyoIJc7sg51Qu3rFghdM0dASiWeY=",
+        "description": "Gondolas glide through narrow canals between historic stone buildings...",
+        "rating": 4.7,
+        "price": "300",
+        "duration": "2",
+        "location": "Venice, Italy",
+        "category": "Cities"
+    },
+    {
+        "id": "13",
+        "name": "Amazon Rainforest Expedition",
+        "image": "https://plus.unsplash.com/premium_photo-1670020264568-a8adc2da5b61?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8QW1hem9uJTIwUmFpbmZvcmVzdCUyMEV4cGVkaXRpb258ZW58MHx8MHx8fDA%3D",
+        "description": "Venture deep into the Amazon for a wildlife-rich experience...",
+        "rating": 4.8,
+        "price": "350",
+        "duration": "5",
+        "location": "Amazon Basin, Brazil",
+        "category": "Forests"
+    },
+    {
+        "id": "14",
+        "name": "Santorini Sunset Villas",
+        "image": "https://images.unsplash.com/photo-1641782282967-e1a733179df1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8U2FudG9yaW5pJTIwU3Vuc2V0JTIwVmlsbGFzfGVufDB8fDB8fHww",
+        "description": "Whitewashed villas cling to the cliffs of Santorini with views of the Aegean Sea...",
+        "rating": 4.9,
+        "price": "500",
+        "duration": "3",
+        "location": "Santorini, Greece",
+        "category": "Beachs"
+    },
+    {
+        "id": "15",
+        "name": "Himalayan Trekking Basecamp",
+        "image": "https://images.unsplash.com/photo-1707127622725-53d1b756078c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8SGltYWxheWFuJTIwVHJla2tpbmclMjBCYXNlY2FtcHxlbnwwfHwwfHx8MA%3D%3D",
+        "description": "Begin your journey to the world’s tallest peaks...",
+        "rating": 5.0,
+        "price": "600",
+        "duration": "6",
+        "location": "Nepal",
+        "category": "Mountains"
+    },
+    {
+        "id": "16",
+        "name": "Tokyo Neon Nights",
+        "image": "https://images.unsplash.com/photo-1518779578993-ec3579fee39f?auto=format&fit=crop&w=800&q=60",
+        "description": "Dive into the futuristic streets of Tokyo...",
+        "rating": 4.6,
+        "price": "200",
+        "duration": "3",
+        "location": "Tokyo, Japan",
+        "category": "Cities"
+    },
+    {
+        "id": "17",
+        "name": "Canadian Rocky Lakes",
+        "image": "https://images.unsplash.com/photo-1583417123076-ab17044e5982?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Q2FuYWRpYW4lMjBSb2NreSUyMExha2VzfGVufDB8fDB8fHww",
+        "description": "Turquoise lakes reflect towering snow-capped peaks...",
+        "rating": 4.9,
+        "price": "400",
+        "duration": "3",
+        "location": "Banff, Canada",
+        "category": "Lakes"
+    },
+    {
+        "id": "18",
+        "name": "Norwegian Fjords Cruise",
+        "image": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=800&q=60",
+        "description": "Sail through majestic fjords surrounded by sheer cliffs and cascading waterfalls...",
+        "rating": 5.0,
+        "price": "550",
+        "duration": "4",
+        "location": "Norway",
+        "category": "Lakes"
+    }
+]
